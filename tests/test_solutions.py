@@ -3,6 +3,7 @@
 from solutions.day_one import day_one
 from solutions.day_two import day_two
 
+
 def test_day_one():
     assert day_one() == (145344468, 11290448)
 
