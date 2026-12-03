@@ -31,7 +31,6 @@ def find_farthest_waypoint(path, pattern, map_index):
     next_index = None
 
     for idx, waypoint in enumerate(pattern):
-
         if waypoint not in path:
             continue
 
@@ -58,11 +57,8 @@ def day_two_b(path: list[str]) -> int:
     remaining_moves = path.copy()
 
     while remaining_moves:
-
         waypoint, map_index, distance = find_farthest_waypoint(
-            remaining_moves,
-            map_pattern,
-            map_index
+            remaining_moves, map_pattern, map_index
         )
 
         part_two += distance

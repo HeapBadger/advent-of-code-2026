@@ -16,8 +16,10 @@ def read_input(filename: str) -> list[str]:
         raise FileNotFoundError(f"Input file not found: {file_path}") from None
 
     except PermissionError:
-        raise PermissionError(f"Permission denied when accessing \
-                : {file_path}") from None
+        raise PermissionError(
+            f"Permission denied when accessing \
+                        : {file_path}"
+        ) from None
 
     except OSError as err:
         raise OSError(f"File error occured: {err}") from err
