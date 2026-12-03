@@ -71,7 +71,6 @@ def day_two_b(path: list[str]) -> int:
     return part_two
 
 
-
 def day_two() -> tuple[int, int]:
     """Solution to AoC 2026 Day 2"""
 
@@ -86,4 +85,3 @@ if __name__ == "__main__":
 
     print(f"Part One: {part_one}")
     print(f"Part Two: {part_two}")
-

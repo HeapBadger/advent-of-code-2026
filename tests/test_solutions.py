@@ -10,4 +10,3 @@ def test_day_one():
 
 def test_day_two():
     assert day_two() == (3714, 6097)
-

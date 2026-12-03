@@ -21,4 +21,3 @@ def read_input(filename: str) -> list[str]:
 
     except OSError as err:
         raise OSError(f"File error occured: {err}") from err
-
