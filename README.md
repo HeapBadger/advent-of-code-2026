@@ -32,5 +32,5 @@ Replace `day_one` with the desired day.
 ## Requirements
 
 - Python 3.10+
-- No external dependencies (standard libraries only).
+- No external dependencies (standard libraries only)
 
