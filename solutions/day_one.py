@@ -12,7 +12,8 @@ def day_one() -> tuple[int, int]:
     for value in file:
         boxes[value] = boxes.get(value, 0) + 1
 
-    sorted_boxes = [key for key,value in sorted(boxes.items(), key=lambda item: item[1])]
+    sorted_boxes = [key for key,value in sorted(boxes.items(),
+                                                key=lambda item: item[1])]
     highest = sorted_boxes[-3:]
     lowest = sorted_boxes[:3]
 

@@ -17,9 +17,9 @@ def day_two_a(path: list[str]) -> int:
 
         if map_pattern[map_index] == path[path_index]:
             path_index += 1  # waypoint reached, look for next waypoint
-        
+
         part_one += 1  # count robot steps
-    
+
     return part_one
 
 
@@ -46,7 +46,10 @@ def find_farthest_waypoint(path, pattern, map_index):
 
 
 def day_two_b(path: list[str]) -> int:
-    """Calculates longest path distance robot can take with letters in programmed path aka from available moves"""
+    """
+    Calculates longest path distance robot can take with letters in
+    programmed path aka from available moves
+    """
 
     map_pattern = ["r", "o", "y", "g", "b", "v"]
 
