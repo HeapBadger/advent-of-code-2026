@@ -29,7 +29,7 @@ jobs:
         run: ruff check .
 
       - name: Run PEP 8 checks
-        run: pycodestyle --max-line-length=79 .
+        run: pycodestyle --max-line-length=88 .
 
       - name: Check formatting
         run: ruff format --check .
