@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 
 from solutions.day_one import day_one
-from solutions.day_two import day_two
 from solutions.day_three import day_three
+from solutions.day_two import day_two
 
 
 def test_day_one():

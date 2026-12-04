@@ -2,7 +2,6 @@
 
 from utils.read_input import read_input
 
-
 Coordinate = tuple[int, int]
 
 
