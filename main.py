@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 from solutions.day_one import day_one
+from solutions.day_three import day_three
 from solutions.day_two import day_two
 
 
@@ -19,6 +20,7 @@ def main() -> None:
 
     print_result(*day_one(), 1)
     print_result(*day_two(), 2)
+    print_result(*day_three(), 3)
 
 
 if __name__ == "__main__":

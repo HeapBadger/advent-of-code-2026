@@ -2,6 +2,7 @@
 
 from solutions.day_one import day_one
 from solutions.day_two import day_two
+from solutions.day_three import day_three
 
 
 def test_day_one():
@@ -10,3 +11,7 @@ def test_day_one():
 
 def test_day_two():
     assert day_two() == (3714, 6097)
+
+
+def test_day_three():
+    assert day_three() == (277, 1103)
