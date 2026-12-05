@@ -13,24 +13,33 @@ My solutions to Advent of Code 2026, written in Python.
 └── README.md
 ```
 
+## Requirements
+
+- Python 3.11+
+- No external dependencies (standard libraries only)
+
 ## Usage
 
 ### Run All Days
 
 ```bash
+cd advent-of-code-2026
 python3 main.py
 ```
 
 ### Run Individual Days
 
 ```bash
+cd advent-of-code-2026
 python3 -m solutions.day_one
 ```
 
 Replace `day_one` with the desired day.
 
-## Requirements
+### Run Testcases
 
-- Python 3.11+
-- No external dependencies (standard libraries only)
-
+```bash
+cd advent-of-code-2026
+pip install pytest
+pytest
+```
