@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 
 from collections import deque
-from utils.read_input import read_input
 
+from utils.read_input import read_input
 
 
 def bfs_distances(graph: dict[int, set[int]], source: int) -> dict[int, int]:
@@ -10,7 +10,7 @@ def bfs_distances(graph: dict[int, set[int]], source: int) -> dict[int, int]:
     Calculates the shortest distance from a source node to every
     reachable node using Breadth-First Search.
     """
-    
+
     queue = deque([source])
     distances = {source: 0}
 
@@ -21,7 +21,7 @@ def bfs_distances(graph: dict[int, set[int]], source: int) -> dict[int, int]:
             if neighbor not in distances:
                 distances[neighbor] = distances[current] + 1
                 queue.append(neighbor)
-                
+
     return distances
 
 
@@ -42,9 +42,9 @@ def process_line(line: str) -> tuple[int, set[int]]:
     try:
         line = line.strip().split("-")
         node = int(line[0])
-        neighbors = {int(num) for num in line[1].strip().split(",") }
-    except ValueError as msg:
-        raise ValueError(f"Node is not a valid integer: {msg}")
+        neighbors = {int(num) for num in line[1].strip().split(",")}
+    except ValueError as err:
+        raise ValueError(f"Node is not a valid integer: {err}") from err
 
     return node, neighbors
 
@@ -90,7 +90,9 @@ def four_node_cycle(graph: dict[int, set[int]]):
                         continue
 
                     if node in graph[next_next_neighbor]:
-                        cycle = frozenset({node, neighbor, next_neighbor, next_next_neighbor})
+                        cycle = frozenset(
+                            {node, neighbor, next_neighbor, next_next_neighbor}
+                        )
                         cycles.add(cycle)
 
     for cycle in cycles:
@@ -120,11 +122,14 @@ def day_six_b(file: list[str]) -> int:
     vector_1_3 = (coords[3][0] - coords[1][0], coords[3][1] - coords[1][1])
 
     print(f"vector_1_2: {vector_1_2}\tvector_1_3: {vector_1_3}")
-    print(f"Distances 2: {bfs_distances(graph, 2)}\tDistances 3: {bfs_distances(graph, 3)}")
+    print(
+        f"Distances 2: {bfs_distances(graph, 2)}\t \
+        Distances 3: {bfs_distances(graph, 3)}"
+    )
     print(graph)
     four_node_cycle(graph)
-    
-    return 0 #coords[2026]
+
+    return 0  # coords[2026]
 
 
 def day_six() -> tuple[int, int]:
