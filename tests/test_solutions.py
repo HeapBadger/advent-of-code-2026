@@ -5,6 +5,7 @@ from solutions.day_four import day_four
 from solutions.day_one import day_one
 from solutions.day_three import day_three
 from solutions.day_two import day_two
+from solutions.day_six import day_six
 
 
 def test_day_one():
@@ -25,3 +26,9 @@ def test_day_four():
 
 def test_day_five():
     assert day_five() == (17816, 39998223)
+
+def test_day_five():
+    assert day_five() == (17816, 39998223)
+
+def test_day_six():
+    assert day_six() == (1079, 0)

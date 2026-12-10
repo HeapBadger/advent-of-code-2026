@@ -38,6 +38,7 @@ def cmd_swap(digits: list[int], nums: list[int]) -> list[int]:
 
 def cmd_oct(digits: list[int]) -> list[int]:
     """Convert the microwave display to octal"""
+
     return list(map(int, oct(int("".join(map(str, digits))))[2:]))
 
 
@@ -106,7 +107,7 @@ def day_five_a(buttons: list[str]) -> int:
 
 
 def day_five_b(buttons: list[str]) -> int:
-    """Find all reachable microwave numbers up to 4 digitss"""
+    """Find all reachable microwave numbers up to 4 digits"""
 
     reachable_digits = set()
     screen = deque([0])

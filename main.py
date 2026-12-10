@@ -5,6 +5,7 @@ from solutions.day_four import day_four
 from solutions.day_one import day_one
 from solutions.day_three import day_three
 from solutions.day_two import day_two
+from solutions.day_six import day_six
 
 
 def print_result(part_one: int, part_two: int, num: int) -> None:
@@ -20,11 +21,12 @@ def print_result(part_one: int, part_two: int, num: int) -> None:
 def main() -> None:
     """Runs all AoC solutions"""
 
-    print_result(*day_one(), 1)
-    print_result(*day_two(), 2)
-    print_result(*day_three(), 3)
-    print_result(*day_four(), 3)
-    print_result(*day_five(), 3)
+    # print_result(*day_one(), 1)
+    # print_result(*day_two(), 2)
+    # print_result(*day_three(), 3)
+    # print_result(*day_four(), 4)
+    # print_result(*day_five(), 5)
+    print_result(*day_six(), 6)
 
 
 if __name__ == "__main__":

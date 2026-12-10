@@ -1,8 +1,12 @@
-# Advent of Code 2026
+# 🎄 Advent of Code 2026 Solutions
+
+![Build Status](https://github.com/HeapBadger/adventofcode/actions/workflows/ci.yml/badge.svg)
 
 My solutions to Advent of Code 2026, written in Python.
 
-## Project Structure
+Advent of Code is created by Eric Wastl. This repository is an independent project and is not affiliated with or endorsed by Advent of Code.
+
+## 📁 Project Structure
 
 ```text
 .
@@ -13,12 +17,22 @@ My solutions to Advent of Code 2026, written in Python.
 └── README.md
 ```
 
-## Requirements
+## 🛠️ Usage
+
+### Requirements
 
 - Python 3.11+
 - No external dependencies (standard libraries only)
 
-## Usage
+Note: each puzzle input needs to be added as:
+
+```text
+.
+├── data/           # Puzzle input files
+    ├── day_one.txt
+    ├── day_two.txt
+    ├── etc.
+```
 
 ### Run All Days
 
@@ -35,11 +49,3 @@ python3 -m solutions.day_one
 ```
 
 Replace `day_one` with the desired day.
-
-### Run Testcases
-
-```bash
-cd advent-of-code-2026
-pip install pytest
-pytest
-```
