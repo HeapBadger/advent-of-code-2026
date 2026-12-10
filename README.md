@@ -10,7 +10,6 @@ Advent of Code is created by Eric Wastl. This repository is an independent proje
 
 ```text
 .
-├── data/           # Puzzle input files
 ├── solutions/      # Individual day solutions
 ├── utils/          # Shared utility functions
 ├── main.py         # Run all solutions

@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
 
-from solutions.day_five import day_five
-from solutions.day_four import day_four
-from solutions.day_one import day_one
-from solutions.day_three import day_three
-from solutions.day_two import day_two
 from solutions.day_six import day_six
 
 
