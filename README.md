@@ -1,6 +1,6 @@
 # 🎄 Advent of Code 2026 Solutions
 
-![Build Status](https://github.com/HeapBadger/adventofcode/actions/workflows/ci.yml/badge.svg)
+![Build Status](https://github.com/HeapBadger/advent-of-code-2026/actions/workflows/ci.yml/badge.svg)
 
 My solutions to Advent of Code 2026, written in Python.
 
